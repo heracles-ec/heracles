@@ -82,4 +82,22 @@ archivePrefix = {arXiv},
 }
 ```
 
-- Decoupling algorithms: WIP
+- Decoupling algorithms:
+```
+@ARTICLE{2026arXiv261137637E,
+       author = {{Euclid Collaboration} and {Ruiz-Zapatero}, J. and {Tessore}, N. and {Joachimi}, B. and {Jeffrey}, N. and {Gatti}, M. and {Whiteway}, L. and {Altieri}, B. and {Andreon}, S. and {Auricchio}, N. and et al.},
+        title = "{Euclid. High signal-to-noise angular power spectrum reconstruction with limited sky coverage}",
+      journal = {arXiv e-prints},
+     keywords = {Cosmology and Nongalactic Astrophysics},
+         year = 2026,
+        month = nov,
+          eid = {arXiv:2611.37637},
+        pages = {arXiv:2611.37637},
+          doi = {10.48550/arXiv.2611.37637},
+archivePrefix = {arXiv},
+       eprint = {2611.37637},
+ primaryClass = {astro-ph.CO},
+       adsurl = {https://scixplorer.org/abs/2026arXiv261137637E},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+```
