@@ -1,0 +1,28 @@
+name: Bug report
+description: Report an error or an unexpected result in Heracles.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Expected and actual behaviour
+      description: What did you expect, and what happened instead? For a numerical discrepancy, include the values and units if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Share a small example or the steps you followed. For catalogue or map inputs, use synthetic data or describe the shape, mask and resolution.
+    validations:
+      required: true
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Traceback or warnings
+      description: Remove any private paths or data before pasting the output.
+      render: text
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the Heracles version or commit, Python version and relevant dependency versions if known.

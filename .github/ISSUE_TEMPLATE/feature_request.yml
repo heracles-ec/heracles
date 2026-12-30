@@ -1,0 +1,22 @@
+name: Feature request
+description: Propose an improvement to Heracles.
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What are you trying to do?
+      description: Describe your analysis and where the current workflow falls short.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would you like Heracles to do?
+      description: A small example of the inputs and desired output is helpful. You do not need to propose an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: If you have tried another approach, what limitations did you encounter?
